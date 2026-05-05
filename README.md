@@ -45,7 +45,7 @@
 | D15-16 | 撒马尔罕 | 2 | 雷吉斯坦+古尔-艾米尔+夜景 |
 | D17-18 | 布哈拉 | 2 | Kalyan宣礼塔+Ark堡垒+交易穹顶 |
 
-→ 每日详情见 [`days/`](days/) 目录下各国文件
+→ 每日详情见 [`days/`](days/) 目录下各国文件 | 预算见 [`budget.md`](budget.md) | 住宿见 [`accommodation.md`](accommodation.md)
 
 ### 弹性段（D19+，灵活安排）
 
@@ -67,36 +67,41 @@
 ## 🎒 行前准备
 
 **只需要办的事**：
-1. ⏰ 吉尔吉斯电子签（5月15日前）
-2. 💵 美元现金$300~400（新无折痕）
-3. 📱 阿拉木图机场买SIM卡
+1. ⏰ 吉尔吉斯电子签（5月15日前）→ [evisa.e-gov.kg](https://www.evisa.e-gov.kg)
+2. 💵 美元现金$300~700（新版无折痕）
+3. 📱 阿拉木图机场买SIM卡（Beeline/Kcell）
 4. 🗺️ 离线地图（OsmAnd/Maps.me三国覆盖）
-5. 🎫 高铁票到塔什干后立刻买（railway.uz）
+5. 🎫 到塔什干后立刻买3段高铁票（railway.uz）
+6. 🏨 提前订阿拉木图前2晚+撒马尔罕/布哈拉住宿
 
-**必带物品**：护照+唇膏+保湿霜+防晒霜+冲锋衣+运动鞋+转换插头（欧标圆孔）
-→ 完整清单见 [`packing.md`](packing.md)
+必带物品：护照+电子签PDF+唇膏+保湿霜+防晒霜+冲锋衣+运动鞋+转换插头（欧标圆孔）
+→ 完整清单见 [`packing.md`](packing.md) | 住宿推荐见 [`accommodation.md`](accommodation.md)
 
 ---
 
 ## 📄 文件导航
 
 ```
-ca-trip/
-├── README.md         ← 你正在看（入口）
-├── flights.md        ← 航班详情+实时价格数据
-├── packing.md        ← 行前准备清单
+travel_to_central_asia/
+├── README.md             ← 你正在看（入口总览）
+├── flights.md            ← 航班详情+实时价格数据
+├── budget.md             ← 预算总览（机票/住宿/餐饮/交通）
+├── accommodation.md      ← 住宿推荐与预订指南
+├── packing.md            ← 行前准备与打包清单
+├── tips.md               ← 实用指南（App/换汇/语言/安全）
 ├── days/
-│   ├── kazakhstan.md ← D1-5 阿拉木图+阿克套每日安排
-│   ├── kyrgyzstan.md ← D6-12 比什凯克+伊塞克湖每日安排
-│   └── uzbekistan.md ← D13+ 塔什干+撒马尔罕+布哈拉每日安排
-│   └── tajikistan.md ← v2.0旧版备查
-└── planning/         ← 原始调研数据（备查，日常不需要看）
+│   ├── kazakhstan.md     ← D1-6 阿拉木图+阿克套每日安排
+│   ├── kyrgyzstan.md     ← D7-12 比什凯克+伊塞克湖每日安排
+│   └── uzbekistan.md     ← D13-18+ 塔什干+撒马尔罕+布哈拉每日安排
+└── planning/             ← 原始调研数据（备查，日常不需要看）
     ├── tajik-visa-real-situation.md  ← 塔吉克签证避雷
-    ├── tas-return-flights-flyai.md   ← TAS回程飞猪实时数据
+    ├── cost-comparison-final.md      ← 正穿vs反穿成本核算
     ├── platform-experience-summary.md ← 各平台经验+避雷汇总
-    └── ...（14个原始调研文件）
+    └── ...（更多原始调研文件）
 ```
+
+→ 日常只需看 **README.md + flights.md + budget.md + accommodation.md + tips.md**
 
 ---
 
-*版本: v3.0 | 更新: 2026-04-25*
+*版本: v3.1 | 更新: 2026-05-05*
