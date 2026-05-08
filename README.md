@@ -109,6 +109,12 @@ travel_to_central_asia/
 ├── packing.md                ← 行前准备与打包清单
 ├── tips.md                   ← 实用指南（App/换汇/语言/安全）
 ├── khiva-to-aktau.md         ← 希瓦→阿克套跨国火车攻略 🆕
+├── culture/                  ← 🆕 历史·宗教·文化·故事
+│   ├── README.md             ← 文化模块导航
+│   ├── silk-road.md          ← 丝绸之路与文明交汇（跨区域主题）
+│   ├── kazakhstan.md         ← 哈萨克文化（阿拉木图+阿克套/曼吉斯套）
+│   ├── kyrgyzstan.md         ← 吉尔吉斯文化（玛纳斯/伊塞克湖/游牧）
+│   └── uzbekistan.md         ← 乌兹别克文化（帖木儿/丝路城市/咸海）
 ├── days/
 │   ├── kazakhstan.md         ← D1-3 阿拉木图 + D26-30 阿克套→阿拉木图→北京
 │   ├── kyrgyzstan.md         ← D4-11 比什凯克+乔尔蓬阿塔+卡拉科尔+塔姆加+明库什+松克尔湖
@@ -121,6 +127,7 @@ travel_to_central_asia/
 ```
 
 → 日常只需看 **README.md + flights.md + budget.md + accommodation.md + tips.md + khiva-to-aktau.md**
+→ 文化背景阅读见 **[`culture/`](culture/)** 目录（丝绸之路/三国历史宗教文化/传说故事）
 
 ---
 
