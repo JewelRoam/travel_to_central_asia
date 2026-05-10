@@ -1,9 +1,8 @@
-# 中亚旅行攻略 🗺️ v3.3
+# 中亚旅行攻略
 
 > **哈萨克斯坦 → 吉尔吉斯斯坦 → 乌兹别克斯坦**（不含塔吉克）
-> **5月20日出发，约30天（含咸海），约6月18日飞回北京**
+> **出发日期见 [meta/anchor.toml](meta/anchor.toml)，约30天（含咸海）**
 > 阿克套移至行程终点（希瓦→跨国火车→阿克套→阿拉木图→北京）
-> 新增咸海（木伊纳克）行程 🆕
 
 ---
 
@@ -13,7 +12,7 @@
 |------|------|
 | 哈萨克斯坦 | 免签30天，无需操作 |
 | 乌兹别克斯坦 | 免签30天，无需操作 |
-| **吉尔吉斯斯坦** | **电子签，5月15日前申请** → [evisa.e-gov.kg](https://www.evisa.e-gov.kg) |
+| **吉尔吉斯斯坦** | **电子签，D-8前申请** → [evisa.e-gov.kg](https://www.evisa.e-gov.kg) |
 
 ---
 
@@ -22,69 +21,49 @@
 | 航段 | 价格 | 说明 |
 |------|------|------|
 | 去程 北京→ALA | ¥1,717 | 长龙航空杭州中转 |
-| **回程 ALA→北京** | **¥1,122** | **HH867直飞（6/18左右）⭐** |
+| **回程 ALA→北京** | **¥1,122** | **HH867直飞 ⭐** |
 | FRU→TAS | ¥500 | 乌兹别克航空HY778 |
 | 阿克套→阿拉木图 | ¥658~788 | DV729/FS7176（单程） |
 | **国际总计** | **约¥3,997~4,127** | |
 
-回程也可选 CZ6028（早上06:40到北京，多¥505但不用凌晨打车）
-→ 航班详情见 [`flights.md`](flights.md)
+→ 航班详情见 [`flights.md`](library/flights/)
 
 ---
 
 ## 📍 行程总览
 
-### 完整路线（D1-D30）
-
+<!-- OVERVIEW_START -->
 | 天数 | 地点 | 晚数 | 亮点 |
 |------|------|------|------|
-| D1-3 | 阿拉木图 | 3 | 升天教堂+绿色巴扎+**大阿拉木图湖管道徒步**+雪山缆车 |
-| D4 | 阿拉木图→比什凯克 | 1 | Korday口岸过关 |
-| D5 | 比什凯克 | 1 | 城市观光+阿拉阿尔恰国家公园徒步 |
-| D6 | 比什凯克→🚂巴雷克奇→乔尔蓬阿塔 | 1 | 火车+小巴，伊塞克湖北岸 |
-| D7 | 乔尔蓬阿塔 | 1 | 岩画+湖滨休闲 |
-| D8 | 乔尔蓬阿塔→卡拉科尔 | 1 | Dungan清真寺+Jeti-Oguz峡谷 |
-| D9 | 卡拉科尔→塔姆加 | 1 | **苏联疗养院**+峡谷徒步 |
-| D10 | 塔姆加→科奇科尔→明库什 | 1 | 铀矿小镇遗迹 |
-| D11 | 明库什→松克尔湖→比什凯克 | 1 | 海拔3016m高山湖泊，当日返回 |
-| D12 | 比什凯克→塔什干 | 1 | 小巴+HY778直飞衔接 |
-| D13-14 | 塔什干 | 2 | 楚苏集市+地铁站+**太阳能熔炉**半日游 |
-| D15-16 | 撒马尔罕 | 2 | 雷吉斯坦+古尔-艾米尔+夜景 |
-| D17-18 | 布哈拉 | 2 | Kalyan宣礼塔+Ark堡垒+交易穹顶 |
-| D19-20 | 希瓦 | 2 | Itchan Kala古城+卡尔塔·米诺尔 |
-| D21 | 希瓦→努库斯 | 1 | 公交+拼车，萨维茨基博物馆 |
-| D22-23 | 咸海（木伊纳克） | 2 | 船坟+干涸湖床+日落 |
-| D24-25 | 跨国火车→阿克套 | 2 | 努库斯→贝伊涅乌→阿克套 |
-| D26-28 | 阿克套 | 3 | Boszhira 2日团+里海放空 |
-| D29-30 | 阿克套→阿拉木图→北京 | — | DV729回阿拉木图+HH867飞回 |
+| D1-3 | 阿拉木图 | 3 | 升天教堂+绿色巴扎+大阿拉木图湖管道徒步 |
+| D4-12 | 比什凯克+伊塞克湖环线 | 9 | 伊塞克湖环线+松克尔湖+明库什鬼镇 |
+| D13-25 | 塔什干→阿克套 | 13 | 撒马尔罕+布哈拉+希瓦+咸海+跨国火车 |
+| D26-30 | 阿克套+返回 | 5 | Boszhira 2日团+里海+HH867返程 |
+<!-- OVERVIEW_END -->
 
-→ 每日详情见 [`days/`](days/) 目录下各国文件
-→ 希瓦→阿克套详细攻略见 [`khiva-to-aktau.md`](khiva-to-aktau.md)
+→ 每日详情见 [`days/`](days/) 目录下各段文件
+→ 希瓦→阿克套详细攻略见 [`khiva-to-aktau.md`](library/routes/khiva-aktau.md)
 
 ---
 
-## 🆕 v3.3 新增内容
+## 🆕 变更说明
 
-1. **大阿拉木图湖管道徒步**：阿拉木图市区经典徒步线，D1-3新增
-2. **吉尔吉斯斯坦逆时针环湖**：比什凯克→巴雷克奇→乔尔蓬阿塔→卡拉科尔→塔姆加→科奇科尔→明库什→松克尔湖→比什凯克
-3. **乔尔蓬阿塔独立停留**：伊塞克湖北岸岩画+湖滨休闲，新增D7
-4. **卡拉科尔单独停留**：Dungan清真寺+Jeti-Oguz峡谷，新增D8
-5. **明库什路线优化**：从塔姆加/科奇科尔方向进入，衔接更顺畅
-6. **行程延长至30天**：5月20日出发，约6月18日返回，新增伊塞克湖深度游
+- **v4.1**: 灵活段落系统 — 段内本地编号 + 全局 D-day 自动派生 + 航班/火车集中管理 → 见 [`CHANGELOG.md`](CHANGELOG.md)
+- 日期变更：改 `meta/anchor.toml` 后运行 `python meta/sync_dates.py`
 
 ---
 
 ## ⚠️ 为什么去掉塔吉克
 
 塔吉克签证对中国公民太难：电子签随机拒签率高，贴纸签只给3~7天停留。
-→ 详情见 [`planning/tajik-visa-real-situation.md`](planning/tajik-visa-real-situation.md)
+→ 签证详情见 [`library/logistics/visas.md`](library/logistics/visas.md)
 
 ---
 
 ## 🎒 行前准备
 
 **只需要办的事**：
-1. ⏰ 吉尔吉斯电子签（5月12日前）→ [evisa.e-gov.kg](https://www.evisa.e-gov.kg)
+1. ⏰ 吉尔吉斯电子签（D-8前申请）→ [evisa.e-gov.kg](https://www.evisa.e-gov.kg)
 2. 💵 美元现金$500~900（新版无折痕）— 行程延长，多带现金
 3. 📱 阿拉木图机场买SIM卡（Beeline/Kcell）
 4. 🗺️ 离线地图（OsmAnd/Maps.me三国覆盖）
@@ -94,7 +73,7 @@
 7. 🔋 充电宝+离线地图（跨国火车段无信号）
 
 必带物品：护照+电子签PDF+唇膏+保湿霜+防晒霜+冲锋衣+运动鞋+转换插头（欧标圆孔）
-→ 完整清单见 [`packing.md`](packing.md) | 住宿推荐见 [`accommodation.md`](accommodation.md)
+→ 完整清单见 [`packing.md`](library/logistics/packing-list.md) | 住宿推荐见 [`accommodation.md`](library/logistics/accommodation-tips.md)
 
 ---
 
@@ -102,33 +81,47 @@
 
 ```
 travel_to_central_asia/
-├── README.md                 ← 你正在看（入口总览）
-├── flights.md                ← 航班详情+实时价格数据
-├── budget.md                 ← 预算总览（机票/住宿/餐饮/交通）
-├── accommodation.md          ← 住宿推荐与预订指南
-├── packing.md                ← 行前准备与打包清单
-├── tips.md                   ← 实用指南（App/换汇/语言/安全）
-├── khiva-to-aktau.md         ← 希瓦→阿克套跨国火车攻略 🆕
-├── culture/                  ← 🆕 历史·宗教·文化·故事
-│   ├── README.md             ← 文化模块导航
-│   ├── silk-road.md          ← 丝绸之路与文明交汇（跨区域主题）
-│   ├── kazakhstan.md         ← 哈萨克文化（阿拉木图+阿克套/曼吉斯套）
-│   ├── kyrgyzstan.md         ← 吉尔吉斯文化（玛纳斯/伊塞克湖/游牧）
-│   └── uzbekistan.md         ← 乌兹别克文化（帖木儿/丝路城市/咸海）
-├── days/
-│   ├── kazakhstan.md         ← D1-3 阿拉木图 + D26-30 阿克套→阿拉木图→北京
-│   ├── kyrgyzstan.md         ← D4-11 比什凯克+乔尔蓬阿塔+卡拉科尔+塔姆加+明库什+松克尔湖
-│   ├── uzbekistan.md         ← D12-24 塔什干+撒马尔罕+布哈拉+希瓦+努库斯+咸海
-│   └── tajikistan.md         ← v2.0旧版备查（已归档）
-└── planning/                 ← 原始调研数据（备查）
-    ├── tajik-visa-real-situation.md  ← 塔吉克签证避雷
-    ├── cost-comparison-final.md      ← 正穿vs反穿成本核算
-    └── ...（更多原始调研文件）
+├── README.md                 ← 入口总览
+├── STATE.md                  ← 旅行实时状态追踪
+├── CHANGELOG.md              ← 版本变更记录
+├── meta/                     ← 元数据（日期、行程、脚本）
+│   ├── anchor.toml           ← 出发日期（唯一手动改）
+│   ├── plan.toml             ← 行程段+航班+火车+事件
+│   ├── dates.toml            ← 脚本生成的日期映射
+│   └── sync_dates.py         ← 日期同步脚本
+├── days/                     ← 行程段（本地Day编号，引用知识库）
+│   ├── kazakhstan-almaty.md          ← 阿拉木图 Day 1-3
+│   ├── kyrgyzstan.md                 ← 吉尔吉斯 Day 1-9
+│   ├── uzbekistan.md                 ← 乌兹别克 Day 1-13
+│   ├── kazakhstan-aktau.md           ← 阿克套+返回 Day 1-5
+│   └── tajikistan.md         ← 已归档（v2.0旧版）
+├── library/                  ← ★ 经验/信息数据库（可复用知识条目）
+│   ├── _index.md             ← 索引+分类导航
+│   ├── flights/              ← 航线知识
+│   │   ├── pek-ala.md        ← 北京→阿拉木图
+│   │   ├── ala-pkx.md        ← 阿拉木图→北京
+│   │   ├── fru-tas.md        ← 比什凯克→塔什干
+│   │   └── sco-ala.md        ← 阿克套→阿拉木图
+│   ├── trains/               ← 火车知识
+│   │   ├── nukus-aktau.md    ← 跨国火车（希瓦→阿克套）
+│   │   ├── uz-highspeed.md   ← 乌兹别克高铁
+│   │   └── bishkek-balykchy.md ← 吉尔吉斯铁路
+│   ├── borders/              ← 口岸知识
+│   │   └── korday.md         ← Korday/Ak-Zhol口岸
+│   ├── destinations/         ← 目的地知识
+│   │   ├── kz/almaty.md      ← 阿拉木图
+│   │   ├── kg/bishkek.md     ← 比什凯克
+│   │   └── uz/               ← 塔什干/撒马尔罕/布哈拉/希瓦
+│   ├── logistics/            ← 通用后勤
+│   │   └── visas.md          ← 签证总览
+│   ├── routes/               ← 多段路线攻略
+│   │   └── khiva-aktau.md       ← 希瓦→阿克套
+│   └── platforms/            ← 工具平台经验
+└── guides/                   ← （已迁移至 library/ 和 meta/plan-details.md）
 ```
 
-→ 日常只需看 **README.md + flights.md + budget.md + accommodation.md + tips.md + khiva-to-aktau.md**
-→ 文化背景阅读见 **[`culture/`](culture/)** 目录（丝绸之路/三国历史宗教文化/传说故事）
+→ 日常看 **README** + **days/** 行程段 + **library/** 知识条目
+→ 行前准备看 **meta/plan-details.md**
 
 ---
 
-*版本: v3.3 | 更新: 2026-05-05*

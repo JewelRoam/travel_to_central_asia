@@ -1,0 +1,252 @@
+# meta/plan.toml — 行程结构定义（v4.0 灵活段落系统）
+#
+# ============================================================
+# ⚠️ 如何调整行程顺序
+# ============================================================
+# 调整顺序只需要：移动 [[segment]] 块上下位置。
+# 脚本根据段落在文件中的顺序自动计算全局 D-day。
+# 例：把乌兹别克斯坦段落移到最前面 → 出发段自动变成乌兹别克
+# 修改后运行：python meta/sync_dates.py
+#
+# ============================================================
+# ⚠️ 如何调整某天的具体内容
+# ============================================================
+# 修改 days/*.md 中的具体段落内容（描述/价格/交通等）
+# 不要修改 ## Day N 标题和 [DREF:dXX] 引用标记
+# 不要修改段内的本地日编号（Day 1, Day 2...）
+#
+# ============================================================
+# ⚠️ 如何调整航班信息
+# ============================================================
+# 航班信息统一管理在 [flights] 下，不要散落在 markdown 正文里
+# 航班时刻/价格变化时只改这里，sync_dates.py 会渲染到各文件
+#
+# ============================================================
+# ⚠️ 如何新增一天 / 删除一天
+# ============================================================
+# 1. 修改 anchor.toml 的 total_days
+# 2. 修改对应段落的 days = N
+# 3. 在 days/*.md 中新增/删除 ## Day N 节
+# 4. 手动同步 STATE.md 的每日进度列表
+# 5. 运行 python meta/sync_dates.py
+
+# ============================================================
+# 行程段定义（顺序即路线顺序）
+# ============================================================
+# id：段落唯一标识符，与 markdown 中的 <!-- SEGMENT:id --> 标记对应
+# file：对应的 markdown 文件路径
+# days：该段包含的天数（从 Day 1 连续编号）
+
+[[segment]]
+id      = "kz_almaty"
+name    = "哈萨克斯坦·阿拉木图"
+short   = "阿拉木图"
+file    = "days/kazakhstan-almaty.md"
+days    = 3
+country = "kz"
+library = ["flights/pek-ala.md", "destinations/kazakhstanalmaty.md"]
+
+[[segment]]
+id      = "kg"
+name    = "吉尔吉斯斯坦·比什凯克+伊塞克湖环线"
+short   = "吉尔吉斯"
+file    = "days/kyrgyzstan.md"
+days    = 9
+country = "kg"
+library = ["borders/korday.md", "trains/bishkek-balykchy.md", "flights/fru-tas.md"]
+
+[[segment]]
+id      = "uz"
+name    = "乌兹别克斯坦·塔什干→阿克套"
+short   = "乌兹别克"
+file    = "days/uzbekistan.md"
+days    = 13
+country = "uz"
+library = ["trains/uz-highspeed.md", "trains/nukus-aktau.md"]
+
+[[segment]]
+id      = "kz_aktau"
+name    = "哈萨克斯坦·阿克套+返回"
+short   = "阿克套+回程"
+file    = "days/kazakhstan-aktau.md"
+days    = 5
+country = "kz"
+library = ["flights/sco-ala.md", "flights/ala-pkx.md"]
+
+# ============================================================
+# 航班信息（单一数据源）
+# ============================================================
+# segment_id：所属段落 id（与上面 [[segment]].id 对应）
+# segment_day：该航班在对应段内的本地日编号
+
+[flights.outbound]
+# 去程主航班
+segment_id   = "kz_almaty"
+segment_day = 1
+flight_no   = "GJ8888+GJ8217"
+route       = "PEK(首都T3)→HGH(杭州T4)→ALA"
+leg1        = "GJ8888 PEK(首都T3) 10:45→HGH(杭州T4) 13:05"
+leg2        = "GJ8217 HGH(杭州T4) 18:20→ALA 21:45"
+price       = 1717
+currency    = "CNY"
+notes       = "长龙航空杭州中转；确认行李直挂政策"
+
+[flights.return_main]
+# 回程主航班
+segment_id   = "kz_aktau"
+segment_day = 5
+flight_no   = "HH867"
+route       = "ALA→PKX(大兴)"
+departure   = "16:00"
+arrival     = "00:30(+1)"
+price       = 1122
+currency    = "CNY"
+notes       = "直飞；班期：周二/四/六/日"
+notes_backup = "备选CZ6028 22:20→06:40(+1) ¥1627"
+
+[flights.kg_uz]
+# 内陆航班：比什凯克→塔什干
+segment_id   = "kg"
+segment_day = 9
+flight_no   = "HY778"
+route       = "FRU→TAS"
+price       = 500
+currency    = "CNY"
+notes       = "1h20m，乌兹别克航空"
+
+[flights.aktau_ala]
+# 阿克套→阿拉木图
+segment_id   = "kz_aktau"
+segment_day = 4
+flight_no   = "DV729"
+route       = "SCO→ALA"
+departure   = "20:30"
+arrival     = "23:20"
+price       = 788
+currency    = "CNY"
+notes       = "晚班，白天活动后飞"
+
+# ============================================================
+# 火车信息（单一数据源）
+# ============================================================
+
+[trains.kg_domestic]
+# 吉尔吉斯国内：比什凯克→巴雷克奇
+segment_id   = "kg"
+segment_day = 3
+route       = "比什凯克→巴雷克奇"
+duration    = "3.5~4h"
+price       = 200
+currency    = "KGS"
+notes       = "夏季周三/五/日班次；Day 2务必到站确认时刻表"
+
+[trains.cross_border]
+# 跨国火车：努库斯→贝伊涅乌→阿克套
+segment_id    = "uz"
+segment_day   = 12
+route_nukus    = "努库斯→贝伊涅乌"
+route_aktau   = "贝伊涅乌→阿克套"
+price_nukus   = 212000
+currency_nukus = "UZS"
+price_aktau   = 1400
+currency_aktau = "KZT"
+notes         = "⚠️ 努库斯→贝伊涅乌非每日开行，需提前确认"
+
+# ============================================================
+# 行前截止日期（D-offset = 相对出发日的天数，负数=出发前）
+# ============================================================
+
+[[deadline]]
+label       = "visa_kg"
+offset      = -8
+description = "吉尔吉斯电子签申请截止（需3~5工作日）"
+action      = "前往 evisa.e-gov.kg 提交申请"
+
+[[deadline]]
+label       = "book_almaty_hotel"
+offset      = -5
+description = "预订阿拉木图前2晚住宿（刚到需要稳定落脚点）"
+
+[[deadline]]
+label       = "book_samarkand_bukhara_khiva"
+offset      = -5
+description = "预订撒马尔罕+布哈拉+希瓦住宿（旺季满房快）"
+
+[[deadline]]
+label       = "book_flights"
+offset      = -3
+description = "确认去程+回程+内陆机票已出票"
+
+[[deadline]]
+label       = "prepare_usd_cash"
+offset      = -2
+description = "银行换美元现金$500~900（新版无折痕）"
+
+[[deadline]]
+label       = "download_offline_maps"
+offset      = -1
+description = "下载OsmAnd/Maps.me三国离线地图"
+
+# ============================================================
+# 关键事件
+# ============================================================
+
+[[event]]
+label       = "outbound_flight"
+segment_id  = "kz_almaty"
+local_day   = 1
+description = "北京→阿拉木图（长龙航空GJ8888+GJ8217）"
+
+[[event]]
+label       = "cross_korday"
+segment_id  = "kg"
+local_day   = 1
+description = "Korday口岸陆路过境 哈萨克→吉尔吉斯"
+
+[[event]]
+label       = "train_bishkek_balykchy"
+segment_id  = "kg"
+local_day   = 3
+description = "比什凯克→巴雷克奇火车（⚠️ 班次需确认）"
+
+[[event]]
+label       = "fru_tas_flight"
+segment_id  = "kg"
+local_day   = 9
+description = "比什凯克→塔什干（乌兹别克航空HY778）"
+
+[[event]]
+label       = "buy_railway_tickets"
+segment_id  = "uz"
+local_day   = 1
+description = "到塔什干后立刻买全程高铁票（TAS→SKD→BUH→UGC）"
+
+[[event]]
+label       = "cross_border_train"
+segment_id  = "uz"
+local_day   = 12
+description = "努库斯→贝伊涅乌跨国火车（⚠️ 非每日开行）"
+
+[[event]]
+label       = "aktau_arrive"
+segment_id  = "kz_aktau"
+local_day   = 1
+description = "火车07:55到达阿克套"
+
+[[event]]
+label       = "boszhira_tour"
+segment_id  = "kz_aktau"
+local_day   = 2
+description = "Boszhira 2日团出发"
+
+[[event]]
+label       = "aktau_ala_flight"
+segment_id  = "kz_aktau"
+local_day   = 4
+description = "阿克套→阿拉木图（DV729）"
+
+[[event]]
+label       = "return_flight"
+segment_id  = "kz_aktau"
+local_day   = 5
+description = "阿拉木图→北京（HH867直飞）"

@@ -1,0 +1,2 @@
+# Python >= 3.11 (for tomllib standard library)
+# No external packages required
