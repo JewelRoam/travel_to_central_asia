@@ -1,5 +1,5 @@
 # meta/anchor.toml — 中亚旅行日期锚点
 # 修改 departure_date 后运行: python meta/sync_dates.py
 
-departure_date = "2026-05-20"
-total_days = 30
+departure_date = "2026-05-19"
+total_days = 29

@@ -1,38 +1,37 @@
 # meta/dates.toml — 自动生成，勿手动编辑
 # 由 sync_dates.py 从 anchor.toml + plan.toml 生成
-# 出发日期: 2026-05-20
+# 出发日期: 2026-05-19
 
-departure_date = "2026-05-20"
-total_days = 30
+departure_date = "2026-05-19"
+total_days = 29
 
 # D-day → 日期映射
-D1 = { date = "2026-05-20", cn = "5月20日", weekday = "周三" }
-D2 = { date = "2026-05-21", cn = "5月21日", weekday = "周四" }
-D3 = { date = "2026-05-22", cn = "5月22日", weekday = "周五" }
-D4 = { date = "2026-05-23", cn = "5月23日", weekday = "周六" }
-D5 = { date = "2026-05-24", cn = "5月24日", weekday = "周日" }
-D6 = { date = "2026-05-25", cn = "5月25日", weekday = "周一" }
-D7 = { date = "2026-05-26", cn = "5月26日", weekday = "周二" }
-D8 = { date = "2026-05-27", cn = "5月27日", weekday = "周三" }
-D9 = { date = "2026-05-28", cn = "5月28日", weekday = "周四" }
-D10 = { date = "2026-05-29", cn = "5月29日", weekday = "周五" }
-D11 = { date = "2026-05-30", cn = "5月30日", weekday = "周六" }
-D12 = { date = "2026-05-31", cn = "5月31日", weekday = "周日" }
-D13 = { date = "2026-06-01", cn = "6月1日", weekday = "周一" }
-D14 = { date = "2026-06-02", cn = "6月2日", weekday = "周二" }
-D15 = { date = "2026-06-03", cn = "6月3日", weekday = "周三" }
-D16 = { date = "2026-06-04", cn = "6月4日", weekday = "周四" }
-D17 = { date = "2026-06-05", cn = "6月5日", weekday = "周五" }
-D18 = { date = "2026-06-06", cn = "6月6日", weekday = "周六" }
-D19 = { date = "2026-06-07", cn = "6月7日", weekday = "周日" }
-D20 = { date = "2026-06-08", cn = "6月8日", weekday = "周一" }
-D21 = { date = "2026-06-09", cn = "6月9日", weekday = "周二" }
-D22 = { date = "2026-06-10", cn = "6月10日", weekday = "周三" }
-D23 = { date = "2026-06-11", cn = "6月11日", weekday = "周四" }
-D24 = { date = "2026-06-12", cn = "6月12日", weekday = "周五" }
-D25 = { date = "2026-06-13", cn = "6月13日", weekday = "周六" }
-D26 = { date = "2026-06-14", cn = "6月14日", weekday = "周日" }
-D27 = { date = "2026-06-15", cn = "6月15日", weekday = "周一" }
-D28 = { date = "2026-06-16", cn = "6月16日", weekday = "周二" }
-D29 = { date = "2026-06-17", cn = "6月17日", weekday = "周三" }
-D30 = { date = "2026-06-18", cn = "6月18日", weekday = "周四" }
+D1 = { date = "2026-05-19", cn = "5月19日", weekday = "周二" }
+D2 = { date = "2026-05-20", cn = "5月20日", weekday = "周三" }
+D3 = { date = "2026-05-21", cn = "5月21日", weekday = "周四" }
+D4 = { date = "2026-05-22", cn = "5月22日", weekday = "周五" }
+D5 = { date = "2026-05-23", cn = "5月23日", weekday = "周六" }
+D6 = { date = "2026-05-24", cn = "5月24日", weekday = "周日" }
+D7 = { date = "2026-05-25", cn = "5月25日", weekday = "周一" }
+D8 = { date = "2026-05-26", cn = "5月26日", weekday = "周二" }
+D9 = { date = "2026-05-27", cn = "5月27日", weekday = "周三" }
+D10 = { date = "2026-05-28", cn = "5月28日", weekday = "周四" }
+D11 = { date = "2026-05-29", cn = "5月29日", weekday = "周五" }
+D12 = { date = "2026-05-30", cn = "5月30日", weekday = "周六" }
+D13 = { date = "2026-05-31", cn = "5月31日", weekday = "周日" }
+D14 = { date = "2026-06-01", cn = "6月1日", weekday = "周一" }
+D15 = { date = "2026-06-02", cn = "6月2日", weekday = "周二" }
+D16 = { date = "2026-06-03", cn = "6月3日", weekday = "周三" }
+D17 = { date = "2026-06-04", cn = "6月4日", weekday = "周四" }
+D18 = { date = "2026-06-05", cn = "6月5日", weekday = "周五" }
+D19 = { date = "2026-06-06", cn = "6月6日", weekday = "周六" }
+D20 = { date = "2026-06-07", cn = "6月7日", weekday = "周日" }
+D21 = { date = "2026-06-08", cn = "6月8日", weekday = "周一" }
+D22 = { date = "2026-06-09", cn = "6月9日", weekday = "周二" }
+D23 = { date = "2026-06-10", cn = "6月10日", weekday = "周三" }
+D24 = { date = "2026-06-11", cn = "6月11日", weekday = "周四" }
+D25 = { date = "2026-06-12", cn = "6月12日", weekday = "周五" }
+D26 = { date = "2026-06-13", cn = "6月13日", weekday = "周六" }
+D27 = { date = "2026-06-14", cn = "6月14日", weekday = "周日" }
+D28 = { date = "2026-06-15", cn = "6月15日", weekday = "周一" }
+D29 = { date = "2026-06-16", cn = "6月16日", weekday = "周二" }
