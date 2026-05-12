@@ -21,6 +21,7 @@
 
 ## Day 1｜比什凯克 🏛️ + 阿拉阿尔恰国家公园
 
+> 📎 参考: [吉尔吉斯亮点](../library/destinations/kg/kyrgyzstan.md) · [阿拉阿尔恰](../library/destinations/kg/ala-archa.md)
 > D22 — 6月9日 周二
 
 昨天已到比什凯克安顿好，今天全天探索。
@@ -49,6 +50,7 @@
 
 ## Day 2｜比什凯克→🚂巴雷克奇→乔尔蓬阿塔
 
+> 📎 参考: [比什凯克→巴雷克奇 🚂](../library/trains/bishkek-balykchy.md) · [乔尔蓬阿塔](../library/destinations/kg/cholpon-ata.md)
 > D23 — 6月10日 周三
 
 > ⭐ 坐火车穿越 Boom 峡谷到巴雷克奇，再转小巴到伊塞克湖北岸
@@ -83,6 +85,7 @@
 
 ## Day 3｜伊塞克湖 🏖️ 乔尔蓬阿塔
 
+> 📎 参考: [乔尔蓬阿塔](../library/destinations/kg/cholpon-ata.md)
 > D24 — 6月11日 周四
 
 **上午**：⭐ **骑马体验**
@@ -101,6 +104,7 @@
 
 ## Day 4｜乔尔蓬阿塔→卡拉科尔 🏔️
 
+> 📎 参考: [卡拉科尔+Jeti-Oguz](../library/destinations/kg/karakol.md)
 > D25 — 6月12日 周五
 
 - 小巴/拼车，约 1~1.5h，100~150 索姆
@@ -122,6 +126,7 @@
 
 ## Day 5｜卡拉科尔→塔姆加 🏥 苏联疗养院
 
+> 📎 参考: [塔姆加疗养院](../library/destinations/kg/tamga.md)
 > D26 — 6月13日 周六
 
 - 小巴/拼车沿湖南岸公路，约 1.5~2h，150~250 索姆
@@ -151,6 +156,7 @@
 
 ## Day 6｜塔姆加→科奇科尔→明库什 🚐
 
+> 📎 参考: [明库什铀矿鬼镇](../library/destinations/kg/ming-kush.md)
 > D27 — 6月14日 周日
 
 ### 塔姆加→科奇科尔
@@ -190,6 +196,7 @@
 
 ## Day 7｜明库什→松克尔湖→比什凯克 🚐
 
+> 📎 参考: [松克尔湖](../library/destinations/kg/song-kol.md)
 > D28 — 6月15日 周一
 
 ### 去松克尔湖后回比什凯克（推荐 ⭐）
@@ -221,9 +228,9 @@
 
 ## Day 8｜🏠 回程：比什凯克→阿拉木图→北京 ✈️
 
+> 📎 参考: [Korday口岸](../library/borders/korday.md) · [HH867回程](../library/flights/ala-pek-hh867.md)
 > D29 — 6月16日 周二
 
-> 📎 参考: [Korday 口岸](../library/borders/korday.md)、[HH867](../library/flights/ala-pek-hh867.md)
 
 **上午**：
 - 🚌 早起，比什凯克→Sayran 车站小巴→Korday 口岸（约 4h，¥50）

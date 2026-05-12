@@ -16,7 +16,7 @@
 
 ## Day 1｜北京→阿拉木图 ✈️
 
-> 📎 参考: [pek-ala 航班](../library/flights/pek-ala.md)
+> 📎 参考: [pek-ala 航班](../library/flights/pek-ala.md) · [哈萨克斯坦亮点](../library/destinations/kz/kazakhstan.md)
 
 | 项目 | 详情 |
 |------|------|
@@ -37,6 +37,7 @@
 
 ## Day 2｜KK Tour Day 1 ⛰️ Kolsay + Kaiyndy 湖
 
+> 📎 参考: [哈萨克斯坦亮点](../library/destinations/kz/kazakhstan.md)
 > KK Tour 2 日团，6 个点。Day 1 主打双湖。
 
 | 项目 | 详情 |
@@ -60,6 +61,7 @@
 
 ## Day 3｜KK Tour Day 2 🏜️ 峡谷群
 
+> 📎 参考: [哈萨克斯坦亮点](../library/destinations/kz/kazakhstan.md)
 | 项目 | 详情 |
 |------|------|
 | 出行 | 🚐 KK Tour |
@@ -86,6 +88,7 @@
 
 ## Day 4｜阿拉木图市区 🏙️
 
+> 📎 参考: [哈萨克斯坦亮点](../library/destinations/kz/kazakhstan.md)
 > 自由日，补觉+逛逛
 
 - 升天教堂（Zenkov Cathedral）— 纯木结构，彩色洋葱顶
@@ -100,6 +103,7 @@
 
 ## Day 5｜Big Almaty Lake 徒步 → ✈️ 塔什干
 
+> 📎 参考: [阿拉木图→塔什干 HH602](../library/flights/ala-tas-hh602.md) · [哈萨克斯坦亮点](../library/destinations/kz/kazakhstan.md)
 **白天**：⭐ Big Almaty Lake（大阿拉木图湖）
 - 距市区约 30km，打车 1h 到徒步起点
 - 湖水碧蓝色，背景雪山，阿拉木图名片级风景

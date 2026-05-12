@@ -27,6 +27,7 @@
 
 ## Day 1｜塔什干 🕌
 
+> 📎 参考: [乌兹别克亮点](../library/destinations/uz/uzbekistan.md)
 > D6 — 5月24日 周日
 
 **上午**：
@@ -48,6 +49,7 @@
 
 ## Day 2｜塔什干 ⚡→太阳能熔炉（半日游）
 
+> 📎 参考: [乌兹别克亮点](../library/destinations/uz/uzbekistan.md)
 > D7 — 5月25日 周一
 
 **上午**：⭐ Quyosh 太阳能熔炉（Big Solar Furnace）
@@ -66,6 +68,7 @@
 
 ## Day 3｜塔什干 🏙️
 
+> 📎 参考: [乌兹别克亮点](../library/destinations/uz/uzbekistan.md)
 > D8 — 5月26日 周二
 
 塔什干最后完整一天。
@@ -80,6 +83,7 @@
 
 ## Day 4｜塔什干 → 撒马尔罕 🚂
 
+> 📎 参考: [塔什干→撒马尔罕 🚂](../library/trains/tas-skd.md) · [撒马尔罕](../library/destinations/uz/samarkand.md)
 > D9 — 5月27日 周三
 
 **白天**：塔什干最后半日（闲逛楚苏或去本地茶馆坐坐）
@@ -101,6 +105,7 @@
 
 ## Day 5｜撒马尔罕 🏛️
 
+> 📎 参考: [撒马尔罕](../library/destinations/uz/samarkand.md)
 > D10 — 5月28日 周四
 
 撒马尔罕核心全天。
@@ -121,6 +126,7 @@
 
 ## Day 6｜撒马尔罕 → 布哈拉 🚂
 
+> 📎 参考: [撒马尔罕→布哈拉 🚂](../library/trains/skd-buh.md) · [撒马尔罕](../library/destinations/uz/samarkand.md)
 > D11 — 5月29日 周五
 
 **白天**：
@@ -148,6 +154,7 @@
 
 ## Day 7｜布哈拉 🏛️
 
+> 📎 参考: [布哈拉](../library/destinations/uz/bukhara.md)
 > D12 — 5月30日 周六
 
 05:12 到站，一天刷完布哈拉精华。
@@ -163,6 +170,7 @@
 
 ## Day 8｜布哈拉 → 乌尔根奇 → 希瓦 🚂🚌
 
+> 📎 参考: [布哈拉→乌尔根奇 🚂](../library/trains/buh-urg.md) · [希瓦](../library/destinations/uz/khiva.md)
 > D13 — 5月31日 周日
 
 **凌晨**：
@@ -190,6 +198,7 @@
 
 ## Day 9｜希瓦 🕌
 
+> 📎 参考: [希瓦](../library/destinations/uz/khiva.md)
 > D14 — 6月1日 周一
 
 希瓦古城全天。
@@ -205,6 +214,7 @@
 
 ## Day 10｜希瓦 → 努库斯 🚗
 
+> 📎 参考: [希瓦](../library/destinations/uz/khiva.md) · [努库斯](../library/destinations/uz/nukus.md)
 > D15 — 6月2日 周二
 
 **白天**：希瓦最后半天，补未看的建筑
@@ -219,6 +229,7 @@
 
 ## Day 11｜努库斯 🎨
 
+> 📎 参考: [努库斯·萨维茨基博物馆](../library/destinations/uz/nukus.md)
 > D16 — 6月3日 周三
 
 - ⭐ **萨维茨基博物馆（Savitsky Museum）** — 「沙漠中的卢浮宫」
@@ -234,6 +245,7 @@
 
 ## Day 12｜努库斯 → 木伊纳克 🚗 咸海！
 
+> 📎 参考: [努库斯](../library/destinations/uz/nukus.md)
 > D17 — 6月4日 周四
 
 - 🚗 拼车/包车努库斯→木伊纳克，约 4 小时
@@ -251,6 +263,7 @@
 
 ## Day 13｜木伊纳克 → 努库斯 ✈️
 
+> 📎 参考: [努库斯](../library/destinations/uz/nukus.md)
 > D18 — 6月5日 周五
 
 **上午**：船舶墓地晨光再拍一次
@@ -266,6 +279,7 @@
 
 ## Day 14｜努库斯 → 阿克套 ✈️
 
+> 📎 参考: [努库斯→阿克套 C6211](../library/flights/nukus-aktau-c6211.md)
 > D19 — 6月6日 周六
 
 | 项目 | 详情 |

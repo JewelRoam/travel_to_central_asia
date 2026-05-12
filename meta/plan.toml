@@ -13,7 +13,7 @@ short   = "阿拉木图"
 file    = "days/kazakhstan-almaty.md"
 days    = 5
 country = "kz"
-library = ["flights/pek-ala.md", "destinations/kazakhstanalmaty.md"]
+library = ["flights/pek-ala.md", "destinations/kz/kazakhstan.md"]
 
 [[segment]]
 id      = "uz"
@@ -23,11 +23,11 @@ file    = "days/uzbekistan.md"
 days    = 14
 country = "uz"
 library = [
-  "destinations/uzbekistan.md",
-  "destinations/samarkand.md",
-  "destinations/bukhara.md",
-  "destinations/khiva.md",
-  "destinations/nukus.md",
+  "destinations/uz/uzbekistan.md",
+  "destinations/uz/samarkand.md",
+  "destinations/uz/bukhara.md",
+  "destinations/uz/khiva.md",
+  "destinations/uz/nukus.md",
   "trains/tas-skd.md",
   "trains/skd-buh.md",
   "trains/buh-urg.md",
@@ -40,7 +40,7 @@ short   = "阿克套"
 file    = "days/kazakhstan-aktau.md"
 days    = 2
 country = "kz"
-library = ["destinations/kazakhstanaktau.md"]
+library = ["destinations/kz/kazakhstan.md"]
 
 [[segment]]
 id      = "kg"
@@ -50,13 +50,13 @@ file    = "days/kyrgyzstan.md"
 days    = 8
 country = "kg"
 library = [
-  "destinations/kyrgyzstan.md",
-  "destinations/ala-archa.md",
-  "destinations/cholpon-ata.md",
-  "destinations/karakol.md",
-  "destinations/tamga.md",
-  "destinations/ming-kush.md",
-  "destinations/song-kol.md",
+  "destinations/kg/kyrgyzstan.md",
+  "destinations/kg/ala-archa.md",
+  "destinations/kg/cholpon-ata.md",
+  "destinations/kg/karakol.md",
+  "destinations/kg/tamga.md",
+  "destinations/kg/ming-kush.md",
+  "destinations/kg/song-kol.md",
   "flights/ala-pek-hh867.md",
 ]
 

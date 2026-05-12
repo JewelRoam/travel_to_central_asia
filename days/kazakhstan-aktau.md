@@ -13,6 +13,7 @@
 
 ## Day 1｜Mangystau Safari 一日团 🏜️
 
+> 📎 参考: [哈萨克斯坦亮点](../library/destinations/kz/kazakhstan.md)
 > D20 — 6月7日 周日
 
 | 项目 | 详情 |
@@ -30,6 +31,7 @@ Mangystau 是哈萨克斯坦地貌最魔幻的区域之一，白色石灰岩被�
 
 ## Day 2｜阿克套 → 比什凯克 ✈️
 
+> 📎 参考: [哈萨克斯坦亮点](../library/destinations/kz/kazakhstan.md)
 > D21 — 6月8日 周一
 
 - ✈️ **凌晨航班 阿克套（SCO）→比什凯克（FRU）** 或阿拉木图（ALA）
