@@ -24,6 +24,10 @@ days    = 14
 country = "uz"
 library = [
   "destinations/uzbekistan.md",
+  "destinations/samarkand.md",
+  "destinations/bukhara.md",
+  "destinations/khiva.md",
+  "destinations/nukus.md",
   "trains/tas-skd.md",
   "trains/skd-buh.md",
   "trains/buh-urg.md",
@@ -45,7 +49,16 @@ short   = "吉尔吉斯"
 file    = "days/kyrgyzstan.md"
 days    = 8
 country = "kg"
-library = ["destinations/kyrgyzstan.md", "flights/ala-pek-hh867.md"]
+library = [
+  "destinations/kyrgyzstan.md",
+  "destinations/ala-archa.md",
+  "destinations/cholpon-ata.md",
+  "destinations/karakol.md",
+  "destinations/tamga.md",
+  "destinations/ming-kush.md",
+  "destinations/song-kol.md",
+  "flights/ala-pek-hh867.md",
+]
 
 
 # ============================================================
